@@ -1,0 +1,33 @@
+{
+    "site": "RAJ AIR CARE SYSTEM",
+    "heroSlides": [
+        {
+            "id": "hero-slide-1",
+            "image": "./assets/hero-slide-1.png",
+            "fallback": "#0047AB"
+        },
+        {
+            "id": "hero-slide-2",
+            "image": "./assets/hero-slide-2.png",
+            "fallback": "#0047AB"
+        },
+        {
+            "id": "hero-slide-3",
+            "image": "./assets/hero-slide-3.png",
+            "fallback": "#0047AB"
+        },
+        {
+            "id": "hero-slide-4",
+            "image": "./assets/hero-slide-4.png",
+            "fallback": "#0047AB"
+        }
+    ],
+    "contact": {
+        "phone": [
+            "+91 9751088770",
+            "+91 9944357147"
+        ],
+        "email": "rajair.bluestar@yahoo.in",
+        "address": "No: 1/17, Car street, Bangalore Main Road, Sriperumbudur - 602105"
+    }
+}
